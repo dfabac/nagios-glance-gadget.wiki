@@ -2,6 +2,8 @@
 
 - Pantalla -> sin alarmas
 
+- FIX -> CR/LF en "status_info" (bug en WSNagios) --> tooltip
+
 - Botón refresco manual
 
 - validar URLs en config
