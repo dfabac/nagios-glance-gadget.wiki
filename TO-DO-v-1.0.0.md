@@ -4,13 +4,13 @@
 
 - FIX -> CR/LF en "status_info" (bug en WSNagios) --> tooltip
 
-- Botón refresco manual
+- Botón refresco manual  &#10003;
 
 - validar URLs en config
 
 - extraer a property los valores por defecto de URLs
 
-- "Last updated" en footer. Total services, total hosts
+- "Last updated" en footer. Total services, total hosts   &#10003;
 
 - CSS para footer
 
