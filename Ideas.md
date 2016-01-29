@@ -1,0 +1,3 @@
+- Reschedule (ASAP) en menú desplegable
+- Botón para abrir Nagios
+- Popup CSS con campos para Acknoledge
