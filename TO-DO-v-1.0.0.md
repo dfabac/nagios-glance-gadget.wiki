@@ -12,7 +12,7 @@
 
 - "Last updated" en footer. Total services, total hosts   &#10003;
 
-- CSS para footer
+- CSS para footer   &#10003;
 
 - Formatear fecha en presentación.
 
