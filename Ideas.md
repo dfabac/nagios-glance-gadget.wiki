@@ -2,5 +2,5 @@
 - Botón para abrir Nagios
 - Popup CSS con campos para Acknoledge
 - Pantalla UTILS: 
--- (Des)activar notificaciones
--- Definir ventana de mantenimiento
+ - (Des)activar notificaciones
+ - Definir ventana de mantenimiento
