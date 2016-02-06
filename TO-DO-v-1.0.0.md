@@ -17,3 +17,5 @@
 - Formatear fecha en presentación.
 
 - README
+
+- Div min height ( = all-ok-div + margin)  
