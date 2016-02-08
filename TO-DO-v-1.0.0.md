@@ -1,6 +1,6 @@
 - Dropdown con proyectos y tipos de incidencia en config. Resuelve ---> Caused by: java.lang.IllegalArgumentException: Invalid Project ID '10002'.
 
-- Pantalla -> sin alarmas
+- Pantalla -> sin alarmas &#10003;
 
 - FIX -> CR/LF en "status_info" (bug en WSNagios) --> tooltip
 
@@ -18,6 +18,6 @@
 
 - README
 
-- Div min height ( = all-ok-div + margin)  
+- Div min height ( = all-ok-div + margin)
 
 - set timeout problems.json
