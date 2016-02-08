@@ -14,6 +14,10 @@
 
 - CSS para footer   &#10003;
 
+- opción en blanco en combo proyectos
+
+- combo issue types
+
 - Formatear fecha en presentación.
 
 - README
