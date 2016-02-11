@@ -27,3 +27,5 @@
 - Div min height ( = all-ok-div + margin)
 
 - set timeout problems.json
+
+- Duplicated Edit button ???
