@@ -14,6 +14,8 @@
 
 - CSS para footer   &#10003;
 
+- Reload canvas when going back from config screen without saving changes
+
 - opción en blanco en combo proyectos
 
 - combo issue types
