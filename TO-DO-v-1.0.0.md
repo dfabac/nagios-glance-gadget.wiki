@@ -2,7 +2,7 @@
 
 - Pantalla -> sin alarmas &#10003;
 
-- FIX -> CR/LF en "status_info" (bug en WSNagios) --> tooltip
+- FIX -> CR/LF en "status_info" (bug en WSNagios) --> tooltip    &#10003;
 
 - Botón refresco manual  &#10003;
 
