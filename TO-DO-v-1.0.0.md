@@ -24,7 +24,7 @@
 
 - README
 
-- Div min height ( = all-ok-div + margin)
+- Div min height ( = all-ok-div + margin) &#10003;
 
 - set timeout problems.json
 
