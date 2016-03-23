@@ -16,7 +16,7 @@
 
 - Reload canvas when going back from config screen without saving changes
 
-- opción en blanco en combo proyectos
+- opción en blanco en combo proyectos &#10003;
 
 - combo issue types
 
@@ -29,3 +29,5 @@
 - set timeout problems.json
 
 - Duplicated Edit button ???
+
+- Dismiss any message when returning from config screen  &#10003;
