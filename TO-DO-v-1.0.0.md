@@ -30,4 +30,4 @@
 
 - Duplicated Edit button ???
 
-- Dismiss any message when returning from config screen  &#10003;
+- Dismiss any message when returning from config screen
