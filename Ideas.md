@@ -1,6 +1,6 @@
 - Reschedule (ASAP) en menú desplegable
 - Botón para abrir Nagios
-- Popup CSS con campos para Acknoledge
+- Popup CSS con campos para Acknowledge
 - Pantalla UTILS: 
  - (Des)activar notificaciones
  - Definir ventana de mantenimiento
